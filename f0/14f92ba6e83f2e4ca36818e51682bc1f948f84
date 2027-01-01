@@ -1,0 +1,21 @@
+HERDSMAN.md
+  s_b50e8fde9b1910::t_5884a5e48336eb 12-16,21,119,124-125,153-162
+README.md
+  s_b50e8fde9b1910::t_7bcdf2d656bb10 32-33,35-40
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "f014f92ba6e83f2e4ca36818e51682bc1f948f84",
+  "prompts": {},
+  "sessions": {
+    "s_b50e8fde9b1910": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ac36b8d2-719c-44b7-850f-1ee57cc0cf9d",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "nalajcie <3939983+nalajcie@users.noreply.github.com>"
+    }
+  }
+}
